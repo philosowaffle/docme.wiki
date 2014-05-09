@@ -3,6 +3,7 @@ Welcome to the docme wiki!
 ###Docme Syntax:
 
 * [v1.0.0](https://github.com/philosowaffle/docme/wiki/Documentation-Syntax-v1.0.0) - in development
+* [v0.1.0](https://github.com/philosowaffle/docme/wiki/Docme-Syntax-v0.1.0) - latest stable release
 
 ###Release Versioning
 
