@@ -1,5 +1,8 @@
 Welcome to the docme wiki!
 
+###Docme Syntax:
+
+* [v1.0.0](https://github.com/philosowaffle/docme/wiki/Documentation-Syntax-v1.0.0) - in development
 
 ###Release Versioning
 
