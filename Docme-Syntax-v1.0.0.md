@@ -4,29 +4,29 @@
     /*
       +[title]: myFunction
       +[description]: a single line description of the function
-      +[summary]: {
+      +[summary]: {{
             an example of what a multi-line
             piece of content would look like.
-      }
-      +[code]: {
+      }}
+      +[code]: {{
             any code can go here.
             <script>
                  alert("some js code");         
             </script>
-      }
-      +[input]: {
+      }}
+      +[input]: {{
           -[id]: takes a numeric id
           -[fname]: takes a string for the first name
-      }
-      +[anchor]: {
+      }}
+      +[anchor]: {{
           -[mySecFunc]: mySecondFunction
           -[anything]: mustMatchTheTitleOfAnotherElement
-      }
+      }}
       +[attribute]: content
-      +[attribute]: {
+      +[attribute]: {{
            -[subAttribute]: single line sub content
            -[subAttribute]: sub content
-      }
+      }}
     */
 
     //Second Element
