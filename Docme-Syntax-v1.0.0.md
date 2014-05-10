@@ -1,3 +1,6 @@
+###Example
+ 
+    //First Element
     /*
       +[title]: myFunction
       +[description]: a single line description of the function
@@ -15,17 +18,32 @@
           -[id]: takes a numeric id
           -[fname]: takes a string for the first name
       }
+      +[anchor]: {
+          -[mySecFunc]: mySecondFunction
+          -[anything]: mustMatchTheTitleOfAnotherElement
+      }
       +[attribute]: content
       +[attribute]: {
            -[subAttribute]: single line sub content
            -[subAttribute]: sub content
       }
-
-
-
     */
+
+    //Second Element
+    /*
+       +[title]: mySecondFunction
+       +[description]: the anchor above will link to this element on the page.
+    */
+
+###Notes
 
 * A comment section is denoted by `/* */`
 * Follow the pattern of `+[attributeName]:` followed by your single line content or `{` for multi-line content
 * Sub-attributes are denoted by `-[subAttributeName]:` inside of a main attribute block, sub-attributes do not support blocked content
 * `+[code]` is a reserved word/attribute, it specifies that the following content is multi-line and will be rendered with special code formatting
+* `+[anchor]` is a reserved word/attribute, it specifies what other elements on the page this element relates to.  The `-[subAttribute]` field can be anything you wish, this text will be displayed on the page.  The content of each subattribute must match the content of a `+[title]` attribute in another element in that same file.
+
+###Reserved Words
+
+* `+[code]`
+* `+[anchor]` -> the element it links to MUST have a `+[title]` attribute, however `title` is not reserved.
