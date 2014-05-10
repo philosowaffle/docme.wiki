@@ -19,9 +19,10 @@
           -[fname]: takes a string for the first name
       }}
       +[anchor]: {{
-          -[mySecFunc]: mySecondFunction
-          -[anything]: mustMatchTheTitleOfAnotherElement
-      }}
+          -[mySecFunc]: #mySecondFunction
+          -[anything]: #mustMatchTheTitleOfAnotherElement
+          -[funcInAnotherFile]: filename.html#FuncName
+      }
       +[attribute]: content
       +[attribute]: {{
            -[subAttribute]: single line sub content
@@ -41,7 +42,7 @@
 * Follow the pattern of `+[attributeName]:` followed by your single line content or `{` for multi-line content
 * Sub-attributes are denoted by `-[subAttributeName]:` inside of a main attribute block, sub-attributes do not support blocked content
 * `+[code]` is a reserved word/attribute, it specifies that the following content is multi-line and will be rendered with special code formatting.
-* `+[anchor]` is a reserved word/attribute, it specifies what other elements on the page this element relates to.  The `-[subAttribute]` field can be anything you wish, this text will be displayed on the page.  The content of each subattribute must match the content of a `+[title]` attribute in another element in that same file.
+* `+[anchor]` is a reserved word/attribute, it specifies what other elements on the page this element relates to.  The `-[subAttribute]` field can be anything you wish, this text will be displayed on the page.  The content of each subattribute must match the content of a `+[title]` attribute in another element in that same file.  If you wish to link to an element in another file, simply add the filename (replace the extension with `.html`) before the element to link to.
 
 ###Reserved Words
 
