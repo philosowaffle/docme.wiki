@@ -5,6 +5,10 @@ Welcome to the docme wiki!
 * [v1.0.3](https://github.com/philosowaffle/docme/wiki/Docme-Syntax-v1.0.3)
 * [v0.0.1](https://github.com/philosowaffle/docme/wiki/Docme-Syntax-v0.1.0)
 
+###Contributing
+
+* [Contributing Guidelines](https://github.com/philosowaffle/docme/wiki/Contributing)
+
 ###Release Versioning
 
 Taken from [RubyGem](http://guides.rubygems.org/patterns/#semantic_versioning)
