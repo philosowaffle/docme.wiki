@@ -1,3 +1,4 @@
+###[0.0.1](https://github.com/philosowaffle/docme/tree/0.0.1)   
     /*
       +[title]: myFunction
       +[description]: this function does some cool things
