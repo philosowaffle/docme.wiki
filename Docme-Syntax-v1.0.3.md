@@ -51,3 +51,5 @@
 * `+[title]` -> this attribute defines the header text (or title) for the module
 * `+[code]` -> content here will use special code formatting
 * `+[anchor]` -> the element it links to MUST have a `+[title]` attribute
+
+###[Changelog](https://github.com/philosowaffle/docme/issues?milestone=2&page=1&state=closed)
