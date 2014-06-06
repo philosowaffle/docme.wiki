@@ -1,5 +1,7 @@
 ###General Development
 
+* Create and issue [here](https://github.com/philosowaffle/docme/issues?milestone=&page=1&state=open), or choose an issue to work on.
+* Choose an appropriate milestone if none is selected and assign it to yourself
 * Check out the project from Github
 * Create a branch named `issue-#`
 * Add your feature
