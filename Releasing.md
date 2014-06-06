@@ -17,6 +17,6 @@
 * `gem list docme` check that docme is no longer installed locally
 * `gem install docme`
 * `gem list docme` check version is correct
-* 'docme' check that the gem generates the proper `docme_site`
+* `docme` check that the gem generates the proper `docme_site`
 * Change version to a `SNAPSHOT` version in the gemspec
 * push to master
