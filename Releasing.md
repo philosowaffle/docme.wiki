@@ -12,7 +12,7 @@
 * Checkout master and tag the release.
 * `gem build docme.gemspec`
 * `gem push docme.<version>.gem`
-* `gem list -r docme` ensure proper version is now available
+* `gem list -r docme` ensure proper version is now available (this can take a couple tries)
 * 'sudo gem uninstall docme' uninstall local docme
 * `gem list docme` check that docme is no longer installed locally
 * `gem install docme`
