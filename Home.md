@@ -2,7 +2,7 @@ Welcome to the docme wiki!
 
 ###Docme Syntax:
 
-* [v1.1.0](https://github.com/philosowaffle/docme/wiki/Docme-Syntax-v1.1.0)
+* [v1.1.0 && 1.1.1](https://github.com/philosowaffle/docme/wiki/Docme-Syntax-v1.1.0)
 * [v1.0.3](https://github.com/philosowaffle/docme/wiki/Docme-Syntax-v1.0.3)
 * [v0.0.1](https://github.com/philosowaffle/docme/wiki/Docme-Syntax-v0.0.1)
 
