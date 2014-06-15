@@ -58,19 +58,19 @@
 
 To generate documentation, simply run the following command from the directory where your files are.
 
-    > docme
+     > docme
 
 This will attempt to parse all valid files and generate a folder called `docme_site` containing all the web pages.  You can open the `index.html` in any browser to view your documentation.  You can also specify that docme only parse a particular file or folder using the following commands.
 
-   > docme parse <path/to/file>
+    > docme parse <path/to/file>
 
    OR
 
-  > docme parse <path/to/directory>
-
+   > docme parse <path/to/directory>
+ 
 You can also provide your own CSS styling for your documentation with the following command:
 
-   > docme --style myCSSStyle.erb
+    > docme --style myCSSStyle.erb
 
 Below is the default CSS used, you may provide your own CSS using this as a template, but ensure that you save the it as a `.erb` file before giving it to docme.
 
@@ -106,11 +106,8 @@ Below is the default CSS used, you may provide your own CSS using this as a temp
 
 If at any time you wish to remove the docme pages you can either manually delete the `docme_site` folder or run the following command from a location containing a folder calld `docme_site`.
 
-   > docme clean
+    > docme clean
 
-    Or
-
-   > docme clean <path/to/where/docme_site_folder/is/located>
 
 NOTE: This will remove ALL files in the `docme_site` directory and the folder itself.
 
