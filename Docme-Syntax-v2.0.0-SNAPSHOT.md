@@ -72,7 +72,7 @@ You can also provide your own CSS styling for your documentation with the follow
 
     > docme --style myCSSStyle.erb
 
-Below is the default CSS used, you may provide your own CSS using this as a template, but ensure that you save the it as a `.erb` file before giving it to docme.
+Below is the default CSS used, you may provide your own CSS using this as a template, but ensure that you save it as a `.erb` file before giving it to docme.
 
     #wrapper{
                 width: 70%;
