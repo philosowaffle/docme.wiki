@@ -50,9 +50,9 @@
 
 ###Reserved Words
 
-* `+[title]` -> this attribute defines the header text (or title) for the module and is also used for anchor links
-* `+[code]` -> content here will use special code formatting
-* `+[anchor]` -> the element it links to MUST have a `+[title]` attribute
+* `+[title]` - this attribute defines the header text (or title) for the module and is also used for anchor links
+* `+[code]` - content here will use special code formatting
+* `+[anchor]` - the element it links to MUST have a `+[title]` attribute
 
 ###Docme Usage
 
@@ -66,7 +66,7 @@ This will attempt to parse all valid files and generate a folder called `docme_s
 
    OR
 
-   > docme parse <path/to/directory>
+    > docme parse <path/to/directory>
  
 You can also provide your own CSS styling for your documentation with the following command:
 
@@ -104,7 +104,7 @@ Below is the default CSS used, you may provide your own CSS using this as a temp
             padding:2em;
         }
 
-If at any time you wish to remove the docme pages you can either manually delete the `docme_site` folder or run the following command from a location containing a folder calld `docme_site`.
+If at any time you wish to remove the docme pages you can either manually delete the `docme_site` folder or run the following command from a location containing a folder called `docme_site`.
 
     > docme clean
 
