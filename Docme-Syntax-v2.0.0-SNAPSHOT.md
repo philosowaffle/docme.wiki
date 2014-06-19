@@ -1,6 +1,6 @@
 ####WORK IN PROGRESS
 
-###[2.0.0-SNAPSHOT](https://github.com/philosowaffle/docme/tree)
+###[2.0.0-SNAPSHOT](https://github.com/philosowaffle/docme/tree/2.0.0)
 
 ###Example Syntax
  
@@ -38,6 +38,7 @@
     /*
        +[title]: mySecondFunction
        +[description]: the anchor above will link to this element on the page.
+       +[htmlTag]: Can use html tags like so, click <a href="https://www.google.com">here</a> to go to google.
     */
 
 ###Notes
@@ -68,12 +69,13 @@ This will attempt to parse all valid files and generate a folder called `docme_s
 
     > docme parse <path/to/directory>
  
-You can also provide your own CSS styling for your documentation with the following command:
+You can additionally provide your own CSS, index, or page styling for your documentation with the following command:
 
-    > docme --style myCSSStyle.erb
+    > docme --style myCSSStyle.erb --index myIndexLayout.erb --page myPageLayout.erb
 
 Below is the default CSS used, you may provide your own CSS using this as a template, but ensure that you save it as a `.erb` file before giving it to docme.
 
+```css
     #wrapper{
                 width: 70%;
                 padding-left: 30%;
@@ -103,7 +105,106 @@ Below is the default CSS used, you may provide your own CSS using this as a temp
             background-color:#f5f5f5;
             padding:2em;
         }
+```
 
+Below is the default index used.  The index page is passed an array containing pages with the attributes `name` and `blocks`.
+
+```html
+<!DOCTYPE html>
+<html>
+    <link href="style.css" rel="stylesheet">
+    <link href="https://netdna.bootstrapcdn.com/bootstrap/3.1.1/css/bootstrap.min.css" rel="stylesheet" media="screen">
+    <body>
+        <div id="wrapper">
+            <div class="list-group">
+                <% for @page in @pages %>
+                    <a href="<%= @page.name %>.html" class="list-group-item list-group-item-info"><%= @page.name %></a>
+                <% end %>
+            </div>
+        </div>
+    </body>
+</html>
+```
+
+Below is the default page layout.  Each page is passed a an array of `@blocks`, and an `@index` containing an array of all the pages.  Each block in the `@blocks` array contains an array of `@attributes`.
+
+```html
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <link href="style.css" rel="stylesheet">
+    </head>
+    <link href="https://netdna.bootstrapcdn.com/bootstrap/3.1.1/css/bootstrap.min.css" rel="stylesheet" media="screen">
+    <body>
+        <nav class="navbar navbar-default navbar-static-top" role="navigation">
+          <div class="container">
+            <div class="collapse navbar-collapse">
+                <ul class="nav navbar-nav">
+                    <li><a class="navbar-brand" href="#"><%= @name%></a></li>
+                </ul>
+            </div>
+          </div>
+        </nav>
+        <div id="side-panel" class="panel panel-default">
+            <a href="index.html" class="list-group-item list-group-item-info">INDEX</a>
+            <% for @page in @index %>
+                <a class="list-group-item list-group-item-info" href="<%= @page %>.html"><%= @page %></a>
+            <% end %>
+        </div>
+        <div id="panels-wrapper">
+            <% for @block in @blocks %>
+                <div class="panel panel-primary">
+                    <% @attributes = @block.attributes %>
+                    <% for @attribute in @attributes %>
+                        <% if @attribute[0] == "TITLE" %>
+                            <div class="panel-heading" id="<%= @attribute[1]%>">
+                                    <h2 class="panel-title"><%= @attribute[1] %></h2>
+                              </div>
+                              <div class="panel-body">
+                        <% end %>
+                        <% if @attribute[0] == "CODE" %>
+                                <h4>CODE</h4>
+                                    <p class="code"><%= @attribute[1] %></p>
+                        <% end %>
+                        <% if @attribute[0] != "TITLE" && @attribute[0] != "CODE" %>
+                            <% if @attribute[1].class == Hash %>
+                                <% if @attribute[0] == "ANCHOR" %>
+                                    <h4><%= @attribute[0] %></h4>
+                                    <table class="table">
+                                        <% for @item in @attribute[1]%>
+                                            <tr>
+                                                <th><%= @item[0] %></th>
+                                                <td><a href="<%= @item[1] %>"><%= @item[1] %></a></td>
+                                            </tr>
+                                        <% end %>
+                                    </table>
+                                <% else %>
+                                    <h4><%= @attribute[0] %></h4>
+                                    <table class="table">
+                                        <% for @item in @attribute[1]%>
+                                            <tr>
+                                                <th><%= @item[0] %></th>
+                                                <td><%= @item[1] %></td>
+                                            </tr>
+                                        <% end %>
+                                    </table>
+                                <% end %>
+                            <% end %>
+                            <% if @attribute[0] != "CODE" && @attribute[0] != "TITLE" && @attribute[1].class != Hash%>
+                                <h4><%= @attribute[0]%></h4>
+                                <p><%= @attribute[1] %></p>
+                            <% end %>
+                        <%  end %>
+                    <% end %>
+                    </div>
+                </div>
+            <% end %>
+            </div>
+        <script src="https://netdna.bootstrapcdn.com/bootstrap/3.1.1/js/bootstrap.min.js"></script>
+    </body>
+</html>
+```
 If at any time you wish to remove the docme pages you can either manually delete the `docme_site` folder or run the following command from a location containing a folder called `docme_site`.
 
     > docme clean
@@ -111,4 +212,4 @@ If at any time you wish to remove the docme pages you can either manually delete
 
 NOTE: This will remove ALL files in the `docme_site` directory and the folder itself.
 
-###[Changelog]()
+###[Changelog](https://github.com/philosowaffle/docme/issues?milestone=4&state=closed)
