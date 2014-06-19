@@ -6,7 +6,7 @@
  
     //First Element
     /*
-      +[title]: myFunction
+      +[title]: bc_printHelloWorld
       +[description]: a single line description of the function
       +[summary]: {{
             an example of what a multi-line
@@ -23,7 +23,7 @@
           -[fname]: takes a string for the first name
       }}
       +[anchor]: {{
-          -[mySecFunc]: #mySecondFunction
+          -[mySecFunc]: #bc_deleteHelloWorld
           -[anything]: #mustMatchTheTitleOfAnotherElement
           -[funcInAnotherFile]: filename.html#FuncName
       }}
@@ -33,13 +33,25 @@
            -[subAttribute]: sub content
       }}
     */
+        function bc_printHelloWorld( elementID ){
+        try{
+            document.getElementById( elementID ).innerHTML = "Hello World!";
+        } catch( error ){
+            logAndThrow( error, "It's possible the id you supplied does not exist." );
+        }
 
     //Second Element
     /*
-       +[title]: mySecondFunction
+       +[title]: bc_deleteHelloWorld
        +[description]: the anchor above will link to this element on the page.
        +[htmlTag]: Can use html tags like so, click <a href="https://www.google.com">here</a> to go to google.
     */
+        function bc_deleteHelloWorld( elementID ){
+        try{
+            document.getElementById( elementID ).innerHTML = "";
+        } catch( error ){
+            logAndThrow( error, "It's possible the id you supplied does not exist." );
+        }
 
 ###Notes
 
