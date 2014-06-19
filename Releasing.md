@@ -2,7 +2,6 @@
 * Update the date field in gemspec
 * `bundle install'
 * 'bundle exec rake'
-* 'bundle exec rubocop'
 * `gem build docme.gemspec`
 * `gem install ./docme-<version>.gem`
 * `docme` confirm output of all expected files
