@@ -3,7 +3,7 @@
 * `bundle install`
 * `bundle exec rake`
 * `gem build docme.gemspec`
-* `gem install ./docme-<version>.gem`
+* `gem install docme-<version>.gem`
 * `docme` confirm output of all expected files
 * Commit and submit pull request to master
 * Confirm travis builds successfully.
