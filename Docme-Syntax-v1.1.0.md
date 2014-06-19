@@ -1,6 +1,4 @@
-###[1.1.0](https://github.com/philosowaffle/docme/tree/1.1.0)
-
-###NOTE: v1.1.0 introduced a bug when parsing only a single file, upgrade to [1.1.1](https://github.com/philosowaffle/docme/releases/tag/1.1.1) to fix this issue.
+###[1.1.1](https://github.com/philosowaffle/docme/tree/1.1.1)
 
 ###Example
  
