@@ -3,7 +3,8 @@
 ###[2.0.0-SNAPSHOT](https://github.com/philosowaffle/docme/tree/2.0.0)
 
 ###Example Syntax
- 
+
+```javascript 
     //First Element
     /*
       +[title]: bc_printHelloWorld
@@ -52,6 +53,7 @@
         } catch( error ){
             logAndThrow( error, "It's possible the id you supplied does not exist." );
         }
+```
 
 ###Notes
 
