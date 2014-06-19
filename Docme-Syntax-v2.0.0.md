@@ -1,6 +1,6 @@
 ####WORK IN PROGRESS
 
-###[2.0.0-SNAPSHOT](https://github.com/philosowaffle/docme/tree/2.0.0)
+###[2.0.0](https://github.com/philosowaffle/docme/tree/2.0.0)
 
 ###Example Syntax
 
