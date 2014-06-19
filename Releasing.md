@@ -1,7 +1,7 @@
 * Remove `SNAPSHOT` in gemspec version
 * Update the date field in gemspec
-* `bundle install'
-* 'bundle exec rake'
+* `bundle install`
+* `bundle exec rake`
 * `gem build docme.gemspec`
 * `gem install ./docme-<version>.gem`
 * `docme` confirm output of all expected files
