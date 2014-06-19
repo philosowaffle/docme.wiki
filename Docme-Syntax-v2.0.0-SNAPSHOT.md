@@ -212,4 +212,27 @@ If at any time you wish to remove the docme pages you can either manually delete
 
 NOTE: This will remove ALL files in the `docme_site` directory and the folder itself.
 
+###Rake Task
+
+Require `docme/rake_task`
+
+To simply execute the default docme command:
+
+```ruby
+    DocmeTask::RakeTask.new
+```
+
+To set variables:
+
+```ruby
+    DocmeTask::RakeTask.new(:docme) do |task|
+        task.parse = 'dirTest/'
+        task.verbose = true
+        task.index = 'templates/indexTest.erb'
+        task.page = 'templates/pageTest.erb'
+        task.style = 'templates/testStyle.erb'
+    end
+```
+
+
 ###[Changelog](https://github.com/philosowaffle/docme/issues?milestone=4&state=closed)
