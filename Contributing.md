@@ -12,7 +12,7 @@
 
 * `gem build docme.gemspec`
 * `sudo gem install docme-<version>.gem`
-* `docme test` from the root project directory
+* `docme parse test` from the root project directory
 * Look to see that a `docme_site` folder is created and open the `index.html` file in the browser to confirm everything built correctly.
 
 ###Pull Request
