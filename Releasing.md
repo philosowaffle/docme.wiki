@@ -5,6 +5,7 @@
 * `gem build docme.gemspec`
 * `gem install docme-<version>.gem`
 * `docme` confirm output of all expected files
+* `docme clean` confirm `docme_site` directory is removed
 * Commit and submit pull request to master
 * Confirm travis builds successfully.
 * Merge to master.
