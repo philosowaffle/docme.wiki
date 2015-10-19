@@ -1,6 +1,6 @@
 Welcome to the docme wiki!
 
-Latest Stable: [v2.0.2](https://github.com/philosowaffle/docme/tree/2.0.2)
+Latest Stable: [v2.0.3](https://github.com/philosowaffle/docme/tree/2.0.3)
 
 ###Docme Syntax:
 
