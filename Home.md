@@ -5,7 +5,7 @@ Latest Stable: [v2.0.3](https://github.com/philosowaffle/docme/tree/2.0.3)
 ###Docme Syntax:
 
 * [v2.0.1](https://github.com/philosowaffle/docme/wiki/Docme-Syntax-v2.0.1)
-* [1.1.1](https://github.com/philosowaffle/docme/wiki/Docme-Syntax-v1.1.1) 
+* [v1.1.1](https://github.com/philosowaffle/docme/wiki/Docme-Syntax-v1.1.1) 
 * [v1.0.3](https://github.com/philosowaffle/docme/wiki/Docme-Syntax-v1.0.3)
 * [v0.0.1](https://github.com/philosowaffle/docme/wiki/Docme-Syntax-v0.0.1)
 
